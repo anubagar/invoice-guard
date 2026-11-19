@@ -1,0 +1,477 @@
+[
+  {
+    "vendor_id": "V001",
+    "name": "Nordic Trading GmbH",
+    "address": [
+      "7 BAHNHOFSTRASSE",
+      "BERLIN 46048"
+    ],
+    "country": "DE",
+    "iban": "DE43211755002657744287",
+    "currency": "EUR",
+    "approval_limit": 10000,
+    "prefix": "NTG",
+    "accent": [
+      70,
+      70,
+      70
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V002",
+    "name": "Alpha Logistics Ltd",
+    "address": [
+      "56 RUE DE LA PAIX",
+      "LONDON 23396"
+    ],
+    "country": "GB",
+    "iban": "GB49CCWP87593586857022",
+    "currency": "GBP",
+    "approval_limit": 5000,
+    "prefix": "ALL",
+    "accent": [
+      20,
+      100,
+      80
+    ],
+    "title_right": false
+  },
+  {
+    "vendor_id": "V003",
+    "name": "Blue Ocean Foods BV",
+    "address": [
+      "72 CALLE MAYOR",
+      "PARIS 93320"
+    ],
+    "country": "FR",
+    "iban": "FR5681367606524296237088409",
+    "currency": "EUR",
+    "approval_limit": 25000,
+    "prefix": "BOF",
+    "accent": [
+      20,
+      100,
+      80
+    ],
+    "title_right": false
+  },
+  {
+    "vendor_id": "V004",
+    "name": "Metro Steel SA",
+    "address": [
+      "165 CALLE MAYOR",
+      "PARIS 28726"
+    ],
+    "country": "FR",
+    "iban": "FR3422525832950016740395980",
+    "currency": "EUR",
+    "approval_limit": 5000,
+    "prefix": "MSS",
+    "accent": [
+      90,
+      50,
+      130
+    ],
+    "title_right": false
+  },
+  {
+    "vendor_id": "V005",
+    "name": "Apex Software SL",
+    "address": [
+      "29 RUE DE LA PAIX",
+      "AMSTERDAM 66985"
+    ],
+    "country": "NL",
+    "iban": "NL63EASS9751685131",
+    "currency": "EUR",
+    "approval_limit": 5000,
+    "prefix": "ASS",
+    "accent": [
+      90,
+      50,
+      130
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V006",
+    "name": "Green Energy GmbH",
+    "address": [
+      "29 RUE DE LA PAIX",
+      "BERLIN 50306"
+    ],
+    "country": "DE",
+    "iban": "DE02225078951691569976",
+    "currency": "EUR",
+    "approval_limit": 25000,
+    "prefix": "GEG",
+    "accent": [
+      70,
+      70,
+      70
+    ],
+    "title_right": false
+  },
+  {
+    "vendor_id": "V007",
+    "name": "Harbor Freight Ltd",
+    "address": [
+      "113 KERKSTRAAT",
+      "AMSTERDAM 69177"
+    ],
+    "country": "NL",
+    "iban": "NL28DFIP2206298026",
+    "currency": "EUR",
+    "approval_limit": 10000,
+    "prefix": "HFL",
+    "accent": [
+      90,
+      50,
+      130
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V008",
+    "name": "Silver Line BV",
+    "address": [
+      "148 CALLE MAYOR",
+      "MADRID 41850"
+    ],
+    "country": "ES",
+    "iban": "ES3678104447690438214422",
+    "currency": "EUR",
+    "approval_limit": 5000,
+    "prefix": "SLB",
+    "accent": [
+      70,
+      70,
+      70
+    ],
+    "title_right": false
+  },
+  {
+    "vendor_id": "V009",
+    "name": "Orion Packaging SA",
+    "address": [
+      "26 HAUPTSTRASSE",
+      "MADRID 95477"
+    ],
+    "country": "ES",
+    "iban": "ES4998998142403927449957",
+    "currency": "EUR",
+    "approval_limit": 10000,
+    "prefix": "OPS",
+    "accent": [
+      20,
+      100,
+      80
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V010",
+    "name": "Delta Components SL",
+    "address": [
+      "149 BAHNHOFSTRASSE",
+      "BERLIN 81066"
+    ],
+    "country": "DE",
+    "iban": "DE69030495058008495500",
+    "currency": "EUR",
+    "approval_limit": 25000,
+    "prefix": "DCS",
+    "accent": [
+      120,
+      40,
+      40
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V011",
+    "name": "Summit Office Supply GmbH",
+    "address": [
+      "62 RUE DE LA PAIX",
+      "AMSTERDAM 61876"
+    ],
+    "country": "NL",
+    "iban": "NL16DQLY9065055130",
+    "currency": "EUR",
+    "approval_limit": 10000,
+    "prefix": "SOS",
+    "accent": [
+      120,
+      40,
+      40
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V012",
+    "name": "Redwood Timber Ltd",
+    "address": [
+      "140 BAHNHOFSTRASSE",
+      "PARIS 49651"
+    ],
+    "country": "FR",
+    "iban": "FR5569608269111526726249804",
+    "currency": "EUR",
+    "approval_limit": 25000,
+    "prefix": "RTL",
+    "accent": [
+      30,
+      60,
+      120
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V013",
+    "name": "Bright Print BV",
+    "address": [
+      "164 RUE DE LA PAIX",
+      "LONDON 31178"
+    ],
+    "country": "GB",
+    "iban": "GB09TOLA08958511387882",
+    "currency": "GBP",
+    "approval_limit": 10000,
+    "prefix": "BPB",
+    "accent": [
+      30,
+      60,
+      120
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V014",
+    "name": "Cobalt Chemicals SA",
+    "address": [
+      "105 KERKSTRAAT",
+      "MADRID 30257"
+    ],
+    "country": "ES",
+    "iban": "ES1292171419746721730419",
+    "currency": "EUR",
+    "approval_limit": 25000,
+    "prefix": "CCS",
+    "accent": [
+      120,
+      40,
+      40
+    ],
+    "title_right": false
+  },
+  {
+    "vendor_id": "V015",
+    "name": "Iron Bridge Tools SL",
+    "address": [
+      "58 HAUPTSTRASSE",
+      "LONDON 96511"
+    ],
+    "country": "GB",
+    "iban": "GB83FIWZ26395919192147",
+    "currency": "GBP",
+    "approval_limit": 25000,
+    "prefix": "IBT",
+    "accent": [
+      70,
+      70,
+      70
+    ],
+    "title_right": false
+  },
+  {
+    "vendor_id": "V016",
+    "name": "Lakeside Catering GmbH",
+    "address": [
+      "30 CALLE MAYOR",
+      "MADRID 85574"
+    ],
+    "country": "ES",
+    "iban": "ES3410458697149966195636",
+    "currency": "EUR",
+    "approval_limit": 10000,
+    "prefix": "LCG",
+    "accent": [
+      20,
+      100,
+      80
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V017",
+    "name": "Pioneer Cleaning Ltd",
+    "address": [
+      "174 BAHNHOFSTRASSE",
+      "PARIS 32810"
+    ],
+    "country": "FR",
+    "iban": "FR5663502456442497105638762",
+    "currency": "EUR",
+    "approval_limit": 10000,
+    "prefix": "PCL",
+    "accent": [
+      20,
+      100,
+      80
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V018",
+    "name": "Quartz Electronics BV",
+    "address": [
+      "122 KERKSTRAAT",
+      "LONDON 19545"
+    ],
+    "country": "GB",
+    "iban": "GB25LXOS33168887286459",
+    "currency": "GBP",
+    "approval_limit": 5000,
+    "prefix": "QEB",
+    "accent": [
+      70,
+      70,
+      70
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V019",
+    "name": "Sunrise Textiles SA",
+    "address": [
+      "171 KERKSTRAAT",
+      "PARIS 83259"
+    ],
+    "country": "FR",
+    "iban": "FR6059867585874226756202235",
+    "currency": "EUR",
+    "approval_limit": 10000,
+    "prefix": "STS",
+    "accent": [
+      20,
+      100,
+      80
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V020",
+    "name": "Vertex Consulting SL",
+    "address": [
+      "181 HIGH STREET",
+      "LONDON 18418"
+    ],
+    "country": "GB",
+    "iban": "GB20KIMB83790854923885",
+    "currency": "GBP",
+    "approval_limit": 10000,
+    "prefix": "VCS",
+    "accent": [
+      70,
+      70,
+      70
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V021",
+    "name": "Maple Stationery GmbH",
+    "address": [
+      "125 HAUPTSTRASSE",
+      "PARIS 60968"
+    ],
+    "country": "FR",
+    "iban": "FR6036414160350614032373782",
+    "currency": "EUR",
+    "approval_limit": 5000,
+    "prefix": "MSG",
+    "accent": [
+      70,
+      70,
+      70
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V022",
+    "name": "Falcon Couriers Ltd",
+    "address": [
+      "14 RUE DE LA PAIX",
+      "MADRID 39389"
+    ],
+    "country": "ES",
+    "iban": "ES0567679101165267167189",
+    "currency": "EUR",
+    "approval_limit": 5000,
+    "prefix": "FCL",
+    "accent": [
+      90,
+      50,
+      130
+    ],
+    "title_right": true
+  },
+  {
+    "vendor_id": "V023",
+    "name": "Crystal Water BV",
+    "address": [
+      "148 BAHNHOFSTRASSE",
+      "AMSTERDAM 59192"
+    ],
+    "country": "NL",
+    "iban": "NL81KSBR6178619734",
+    "currency": "EUR",
+    "approval_limit": 25000,
+    "prefix": "CWB",
+    "accent": [
+      30,
+      60,
+      120
+    ],
+    "title_right": false
+  },
+  {
+    "vendor_id": "V024",
+    "name": "Granite Works SA",
+    "address": [
+      "4 CALLE MAYOR",
+      "AMSTERDAM 74251"
+    ],
+    "country": "NL",
+    "iban": "NL39CYQV7479285447",
+    "currency": "EUR",
+    "approval_limit": 25000,
+    "prefix": "GWS",
+    "accent": [
+      120,
+      40,
+      40
+    ],
+    "title_right": false
+  },
+  {
+    "vendor_id": "V025",
+    "name": "Zenith Media SL",
+    "address": [
+      "72 CALLE MAYOR",
+      "BERLIN 41963"
+    ],
+    "country": "DE",
+    "iban": "DE43756343432258551245",
+    "currency": "EUR",
+    "approval_limit": 10000,
+    "prefix": "ZMS",
+    "accent": [
+      70,
+      70,
+      70
+    ],
+    "title_right": false
+  }
+]

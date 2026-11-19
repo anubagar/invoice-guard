@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+.ipynb_checkpoints/
+data/invoices/
+data/crops/
+*.keras
+chroma_db/
+outbox/
