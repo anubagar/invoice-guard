@@ -1,0 +1,26 @@
+{
+  "threshold": 0.14,
+  "accuracy": 0.7917,
+  "precision_tampered": 0.6933,
+  "recall_tampered": 0.963,
+  "false_alarm_rate_on_clean": 0.3485,
+  "confusion_matrix_[[TN,FP],[FN,TP]]": [
+    [
+      43,
+      23
+    ],
+    [
+      2,
+      52
+    ]
+  ],
+  "recall_by_type": {
+    "altered_amount": 1.0,
+    "pasted_patch": 0.8889,
+    "stamp_shift": 1.0
+  },
+  "recall_normal_vs_hard": {
+    "normal": 0.9583,
+    "hard": 1.0
+  }
+}

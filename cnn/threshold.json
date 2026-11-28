@@ -1,0 +1,6 @@
+{
+  "threshold": 0.14,
+  "classes": 2,
+  "selected_on": "validation",
+  "target_recall": 0.95
+}

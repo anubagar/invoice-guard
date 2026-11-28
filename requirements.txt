@@ -1,2 +1,11 @@
 pillow
 numpy
+pytesseract
+tensorflow
+google-genai
+mcp
+chromadb
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+langgraph
