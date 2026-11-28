@@ -2,7 +2,7 @@
 
 An AI pipeline that checks scanned invoices **before they are paid**. It looks for visual tampering with a CNN, reads the invoice with OCR and an LLM, checks the details against vendor, ledger and policy rules, and then **approves, flags for a person, or rejects**, with an explanation and an audit trail.
 
-Capstone project, Certificate in Generative AI (IIT Bombay, June 2026 cohort). Author: *your name here*.
+Capstone project, Certificate in Generative AI (IIT Bombay, June 2026 cohort). Author: Anubha Agarwal
 
 > **All data is synthetic.** No real invoices, vendors, bank accounts or customer data are used anywhere.
 
